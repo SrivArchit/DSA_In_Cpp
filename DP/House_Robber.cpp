@@ -1,4 +1,16 @@
-#include <bits/stdc++.h>
+/*
+Approach:
+- At each house, we have two choices:
+  1. Rob the current house and skip the next one.
+  2. Skip the current house and move to the next house.
+- Recursively compute both choices and take the maximum profit.
+- Use memoization to store the answer for each index to avoid recomputing overlapping subproblems.
+
+Time Complexity: O(n)
+Space Complexity: O(n)
+*/
+
+include <bits/stdc++.h>
 using namespace std;
 
 class Solution {
